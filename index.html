@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Jared Bees | Baseball Analytics</title>
+  <meta name="description" content="Baseball analytics portfolio of Jared Bees.">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="#top">Jared Bees</a>
+      <nav class="nav">
+        <a href="#dashboard">Dashboard</a>
+        <a href="#advance">Advance Report</a>
+        <a href="#projections">Projections</a>
+        <a href="#resume">Resume</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero wrap">
+      <h1>Jared Bees</h1>
+      <div class="contact">
+        <a class="btn primary" href="#resume">Resume</a>
+        <a class="btn" href="mailto:jared.bees1@gmail.com">jared.bees1@gmail.com</a>
+      </div>
+    </section>
+
+    <!-- ===================== 1. MAIN DASHBOARD ===================== -->
+    <section class="project" id="dashboard">
+      <div class="wrap">
+        <div class="project-head">
+          <div class="section-label">Project 01</div>
+          <h2>Main Dashboard</h2>
+        </div>
+
+        <div class="feature">
+          <div class="feature-text">
+            <h3>Individual/Team Pages</h3>
+            <p>Summary of key statistics and visualizations integrated with AWRE video.</p>
+          </div>
+          <div class="clip" data-src="videos/dashboard-pages.mp4" data-label="Individual/Team Pages"
+               data-chapters='[["0:00","Team pitching summary"],["0:02","Pitcher leaderboard"],["0:11","Individual pitcher page"],["0:14","Location, movement and release filters"],["0:24","Pitch details on hover"],["0:25","AWRE video, multiple angles"],["0:33","Pitch type breakdown"],["0:42","Team hitting summary"],["0:46","Custom hitter groups"],["1:02","Individual hitter page"],["1:04","Spray chart and pitch location"],["1:12","AWRE video of balls in play"],["1:28","Hitter pitch type breakdown"],["1:37","Hitter comparison"]]'></div>
+        </div>
+
+        <div class="feature">
+          <div class="feature-text">
+            <h3>Command Tracker</h3>
+            <p>Tracks catcher target and how far the pitch missed.</p>
+            <p>For command miss, pitchers get credit for a consistent miss (i.e. changeup target middle up but actually want to locate middle down).</p>
+            <p>Recommended catcher setup locations for maximizing zone% and 2K value.</p>
+          </div>
+          <div class="clip" data-src="videos/command-tracker.mp4" data-label="Command Tracker"></div>
+        </div>
+
+        <div class="feature">
+          <div class="feature-text">
+            <h3>Stuff+ Maps</h3>
+            <p>Shows current movement profile and how velo/movement changes would affect grade.</p>
+          </div>
+          <div class="clip" data-src="videos/stuff-maps.mp4" data-label="Stuff+ Maps"></div>
+        </div>
+
+        <div class="feature">
+          <div class="feature-text">
+            <h3>Pitch Location Value Maps</h3>
+            <p>Shows how well a pitch performs in different locations and different count situations based on similar pitches.</p>
+          </div>
+          <div class="clip" data-src="videos/location-value.mp4" data-label="Pitch Location Value Maps"></div>
+        </div>
+
+        <div class="feature">
+          <div class="feature-text">
+            <h3>Swing Decision Grades and Maps</h3>
+            <p>Grades swing decisions based on pitch, count, outs, and baserunner state.</p>
+          </div>
+          <div class="clip" data-src="videos/swing-decisions.mp4" data-label="Swing Decision Grades and Maps"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== 2. ADVANCE HITTER REPORT ===================== -->
+    <section class="project" id="advance">
+      <div class="wrap">
+        <div class="project-head">
+          <div class="section-label">Project 02</div>
+          <h2>Advance Hitter Report</h2>
+        </div>
+
+        <div class="feature">
+          <div class="feature-text">
+            <h3>Team Overview</h3>
+            <p>Quick snapshot of the opponent and how their hitters match up against a specific pitcher's arsenal.</p>
+          </div>
+          <div class="clip" data-src="videos/advance-team-overview.mp4" data-label="Team Overview"></div>
+        </div>
+
+        <div class="feature">
+          <div class="feature-text">
+            <h3>Matchup Matrix</h3>
+            <p>Overview of hitter/pitcher matchup predictions. Can pick specific hitters to see which pitcher will perform best in that situation.</p>
+          </div>
+          <div class="clip" data-src="videos/advance-matchup-matrix.mp4" data-label="Matchup Matrix"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== 3. SEASON PROJECTION ===================== -->
+    <section class="project" id="projections">
+      <div class="wrap">
+        <div class="project-head">
+          <div class="section-label">Project 03</div>
+          <h2>Season Projection</h2>
+        </div>
+
+        <div class="feature feature-wide">
+          <div class="feature-text">
+            <h3>Individual Player Projections</h3>
+            <p>Projects player performance and playing time, accounting for conference/level change.</p>
+          </div>
+          <a class="shot" href="images/hitter-projections.png" target="_blank"><img src="images/hitter-projections.png" alt="Hitter projections table" loading="lazy"></a>
+          <a class="shot" href="images/pitcher-projections.png" target="_blank"><img src="images/pitcher-projections.png" alt="Pitcher projections table" loading="lazy"></a>
+          <p class="shot-note">Click an image to view full size.</p>
+        </div>
+
+        <div class="accuracy">
+          <h4>Projection accuracy: typical wOBA miss (points), lower is better</h4>
+          <p class="chart-note">2026 season, projected using only data through 2025.</p>
+          <div class="acc-grid" id="acc-grid"></div>
+          <p class="chart-note">Miss = root-mean-square error in wOBA points (50 points = .050). <strong>Last season</strong> = expect a repeat of last year.<br><strong>3-yr avg</strong> = last three seasons combined. <strong>Marcel</strong> = the standard baseline projection used in pro baseball.</p>
+        </div>
+
+        <div class="feature feature-wide">
+          <div class="feature-text">
+            <h3>Team Projections</h3>
+            <p>Projects team record based on performance and playing time.</p>
+          </div>
+          <a class="shot" href="images/team-projections.png" target="_blank"><img src="images/team-projections.png" alt="Team projections table" loading="lazy"></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== 4. RESUME ===================== -->
+    <section class="project" id="resume">
+      <div class="wrap">
+        <div class="project-head">
+          <div class="section-label">Resume</div>
+          <h2>Resume</h2>
+        </div>
+        <div class="resume-block">
+          <h3>Experience</h3>
+
+          <div class="resume-item">
+            <div class="resume-head"><span><strong>Director of Analytics</strong>, Mercer University Baseball</span><span class="resume-date">August 2026 – Present</span></div>
+            <ul>
+              <li>Utilizing Trackman, Edgertronic, Uplift, iPitch, AWRE, TruMedia, Synergy, and 643 Charts to assist in player development and evaluation</li>
+              <li>Developed dashboard that utilizes machine learning to grade swing decisions based on expected run values from the NCAA D1 RE288 matrix and pitch characteristics/location</li>
+              <li>Created dashboard with simple and advanced stats, spray charts, and more to evaluate player performance from Trackman data integrated with AWRE video</li>
+              <li>Assembling, leading, and mentoring team of analytics students throughout the year</li>
+            </ul>
+          </div>
+
+          <div class="resume-item">
+            <div class="resume-head"><span><strong>MLB Draft League Video Scout</strong>, Synergy Sports</span><span class="resume-date">June 2026 – July 2026</span></div>
+            <ul>
+              <li>Responsible for camera setup and upload of footage from 7 angles to Synergy Video Express</li>
+            </ul>
+          </div>
+
+          <div class="resume-item">
+            <div class="resume-head"><span><strong>Sports Science Data Intern</strong>, Tread Athletics</span><span class="resume-date">May 2025 – August 2025</span></div>
+            <ul>
+              <li>Ran VALD force testing and other subjective and objective tests</li>
+              <li>Wrote program in R that pulled data from databases using SQL queries and found correlations between data collected during testing and key metrics, such as fastball velocity</li>
+              <li>Created a Shiny app with schedule and weekly leaderboard to encourage competition between athletes</li>
+              <li>Developed foundational understanding of strength and conditioning, including writing a sample individualized program for an athlete</li>
+            </ul>
+          </div>
+
+          <div class="resume-item">
+            <div class="resume-head"><span><strong>Collegiate Baseball Pitcher</strong>, Marietta College</span><span class="resume-date">August 2022 – May 2026</span></div>
+            <ul>
+              <li>Played 4 years with experience pitching in conference tournament, regional, and super regional</li>
+            </ul>
+          </div>
+
+          <div class="resume-item">
+            <div class="resume-head"><span><strong>Baseball Coach</strong>, 4:12 Sports Ministries</span><span class="resume-date">June 2024 – August 2024</span></div>
+            <ul>
+              <li>Ensured players of various skill levels had an enjoyable experience while improving their ability</li>
+            </ul>
+          </div>
+
+          <div class="resume-item">
+            <div class="resume-head"><span><strong>Baseball Coach</strong>, Christian Sports International</span><span class="resume-date">June 2022 – August 2022</span></div>
+            <ul>
+              <li>Instructed players from ages 6-16 during camps at sites throughout the Pittsburgh area</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="resume-block">
+          <h3>Education</h3>
+
+          <div class="resume-item">
+            <div class="resume-head"><strong>Master of Business Administration, Certificate in Business and Data Analytics</strong></div>
+            <div class="resume-head"><span>Mercer University, Macon GA</span><span class="resume-date">May 2028 (projected)</span></div>
+          </div>
+
+          <div class="resume-item">
+            <div class="resume-head"><strong>Bachelor of Science in Mathematics, Concentration in Data Analytics, Certificate in Leadership</strong></div>
+            <div class="resume-head"><span>Marietta College, Marietta OH · 3.9 GPA</span><span class="resume-date">May 2026</span></div>
+          </div>
+        </div>
+
+        <div class="resume-block">
+          <h3>Other Skills, Certifications, and Experience</h3>
+
+          <div class="resume-item">
+            <div class="resume-head"><span><strong>Skills:</strong> Excel, Python, SQL, R, Microsoft Access</span></div>
+          </div>
+          <div class="resume-item">
+            <div class="resume-head"><strong>Driveline Foundations of Pitching Certificate</strong><span class="resume-date">July 2026</span></div>
+          </div>
+          <div class="resume-item">
+            <div class="resume-head"><strong>Blast Motion Certificate</strong><span class="resume-date">December 2025</span></div>
+          </div>
+          <div class="resume-item">
+            <div class="resume-head"><span><strong>Research Analyst</strong>, Center for Appalachian Innovation</span><span class="resume-date">January 2026 – May 2026</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <span>Jared Bees</span>
+      <span><a href="mailto:jared.bees1@gmail.com">jared.bees1@gmail.com</a></span>
+    </div>
+  </footer>
+
+  <script src="js/clips.js"></script>
+  <script src="js/accuracy.js"></script>
+</body>
+</html>
